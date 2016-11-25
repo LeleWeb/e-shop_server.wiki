@@ -1,5 +1,26 @@
 # accounts 账户接口
-## 查询账户
+## 查询所有账户
 ~~~
-接口定义
+GET /api/v1/accounts
+~~~
+参数：
+~~~
+无
+~~~
+响应：
+~~~
+{
+    "code": 0,
+    "message": "success",
+    "data": {
+        "id": 1,
+        "uuid": "uuid",
+        "type": "",
+        "mobile_number": "18112345678",
+        "email": "xxx",
+        "level": "1",
+        "created_at": "",
+        "updated_at": ""
+    }
+}
 ~~~
