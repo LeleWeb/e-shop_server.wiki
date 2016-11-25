@@ -28,11 +28,11 @@ GET /api/v1/accounts
 ***
 查询所有账户
 ~~~
-GET /api/v1/accounts
+GET /api/v1/accounts/:id
 ~~~
 参数：
 ~~~
-无
+id: account id
 ~~~
 响应：
 ~~~
