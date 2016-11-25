@@ -1,5 +1,5 @@
 # accounts api
-查询所有账户
+## 查询所有账户
 ~~~
 GET /api/v1/accounts
 ~~~
@@ -28,7 +28,7 @@ GET /api/v1/accounts
 ~~~
 
 ***
-查询所有账户
+## 查询单个账户
 ~~~
 GET /api/v1/accounts/:id
 ~~~
