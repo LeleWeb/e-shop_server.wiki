@@ -1,5 +1,5 @@
-# accounts 账户接口
-## 查询所有账户
+# accounts api
+查询所有账户
 ~~~
 GET /api/v1/accounts
 ~~~
